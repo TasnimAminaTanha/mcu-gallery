@@ -9,20 +9,20 @@ body{
 .main{
     display: flex;
     height: 100vh;
-    overflow: auto;
+    /* overflow: auto; */
     padding: 0.5rem;
 }
 
 .sidebar{
-    position: fixed;
+    /* position: fixed;
     top: 0.5rem;
-    left: 0.5rem;
+    left: 0.5rem; */
     background-color: black;
     width: 340px;
-    height: 100vh ;
+    /* height: 100vh ; */
     border-radius: 1rem;
     /* overflow-y: auto; */
-    /* margin-right: 0.5rem; */
+    margin-right: 0.5rem;
 }
 
 .main-content{
@@ -30,8 +30,9 @@ body{
    flex: 1;
    border-radius: 1rem;
    overflow: auto;
-   margin-left: calc(340px + 0.5rem);
-   margin-bottom: 72px;
+   padding: 0 1.5rem 0 1.5rem ;
+   /* margin-left: calc(340px + 0.5rem);
+   margin-bottom: 72px; */
 }
 
 .music-player{
@@ -171,4 +172,32 @@ a{
     .hide{
         display: none;
     }
+}
+
+.card{
+    background-color: rgb(51, 51, 51) ;
+    width: 150px;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-left: 1.5rem;
+    margin-top: 1rem;
+}
+
+.cards-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-img{
+    width: 100%;
+     border-radius: 0.5rem;
+}
+
+.card-title{
+    font-weight: 600;
+}
+
+.card-info{
+    font-size: 0.85rem;
+    opacity:0.8;
 }
