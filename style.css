@@ -9,19 +9,13 @@ body{
 .main{
     display: flex;
     height: 100vh;
-    /* overflow: auto; */
     padding: 0.5rem;
 }
 
 .sidebar{
-    /* position: fixed;
-    top: 0.5rem;
-    left: 0.5rem; */
     background-color: black;
     width: 340px;
-    /* height: 100vh ; */
     border-radius: 1rem;
-    /* overflow-y: auto; */
     margin-right: 0.5rem;
 }
 
@@ -31,8 +25,6 @@ body{
    border-radius: 1rem;
    overflow: auto;
    padding: 0 1.5rem 0 1.5rem ;
-   /* margin-left: calc(340px + 0.5rem);
-   margin-bottom: 72px; */
 }
 
 .music-player{
@@ -279,3 +271,83 @@ a{
     margin-top: -5px;
 }
 
+.album{
+    display: flex ;
+    align-items:center;
+   width: 25%;
+   gap: 0.75rem;
+   padding: 0 1rem;
+}
+
+.album-img{
+    width: 3rem;
+    height: 3rem;
+   border-radius: 6px;
+   object-fit: cover;
+}
+
+.album-item{
+  margin-right: 20px;
+}
+
+.album-item h5{
+    margin: 0;
+    font-size: 0.75rem;
+    color: white;
+    font-weight: 600;
+}
+
+.album-item p{
+    margin-top: 4px;
+    font-size: 0.75rem;
+    color: #b3b3b3;
+}
+
+.album-item p:hover{
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.album-icon{
+    color: #b3b3b3;
+    font-size: 1rem;
+    margin-left: 2px;
+    cursor: pointer;
+    transition: 0.2s;
+   
+}
+
+.album-icon:hover{
+    color: white;
+}
+
+
+/* controls */
+
+.controls{
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.9rem;
+    padding-right: 1rem;
+}
+
+.control-icon{
+    color: #b3b3b3;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.control-icon:hover{
+    color: white;
+}
+
+.volume-bar{
+    width: 90px;
+    height: 4px;
+    cursor: pointer;
+    accent-color: white;
+}
