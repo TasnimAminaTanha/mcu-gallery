@@ -14,10 +14,15 @@ body{
 }
 
 .sidebar{
+    position: fixed;
+    top: 0.5rem;
+    left: 0.5rem;
     background-color: black;
     width: 340px;
+    height: 100vh ;
     border-radius: 1rem;
-    margin-right: 0.5rem;
+    /* overflow-y: auto; */
+    /* margin-right: 0.5rem; */
 }
 
 .main-content{
@@ -25,6 +30,8 @@ body{
    flex: 1;
    border-radius: 1rem;
    overflow: auto;
+   margin-left: calc(340px + 0.5rem);
+   margin-bottom: 72px;
 }
 
 .music-player{
@@ -129,4 +136,39 @@ a{
     margin-top: 0.5rem;
     height: 2rem;
     width: fit-content;
+}
+
+.dark-badge{
+    background-color: black;
+    color: white;
+}
+
+.sticky-nav{
+    position: sticky;
+    top: 0;
+    background-color: #212121;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0 1rem 0;
+}
+
+.sticky-nav-icons{
+   margin-left: 0.75rem;
+}
+
+.sticky-nav-options{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-item{
+    margin-right: 1rem;
+}
+
+@media (max-width: 1000px) {
+    .hide{
+        display: none;
+    }
 }
